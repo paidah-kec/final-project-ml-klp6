@@ -1,0 +1,66 @@
+{
+  "columns": [
+    "wife_age",
+    "wife_edu",
+    "husband_edu",
+    "num_children",
+    "wife_religion",
+    "wife_working",
+    "husband_occ",
+    "standard_of_living",
+    "media_exposure"
+  ],
+  "classes": [
+    1,
+    2,
+    3
+  ],
+  "numeric": {
+    "wife_age": {
+      "min": 16,
+      "max": 49
+    },
+    "num_children": {
+      "min": 0,
+      "max": 16
+    }
+  },
+  "categorical": {
+    "wife_edu": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "husband_edu": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "wife_religion": [
+      0,
+      1
+    ],
+    "wife_working": [
+      0,
+      1
+    ],
+    "husband_occ": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "standard_of_living": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "media_exposure": [
+      0,
+      1
+    ]
+  }
+}

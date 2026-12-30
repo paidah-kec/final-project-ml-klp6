@@ -1,0 +1,12 @@
+ID,Model,Pra-pemrosesan,Hiperparameter,Metrik CV (rerata ± sd),Metrik uji,Waktu latih (s),Catatan
+E01,Baseline (Dummy),—,strategy=most_frequent,0.1995 ± 0.0015,—,0.028,acuan minimum
+E02,LogisticRegression,StdScaler + OHE + class_weight=balanced,"C=1.0, max_iter=1000",0.5012 ± 0.0375,—,0.089,model linear
+E03,RandomForest,StdScaler + OHE + class_weight=balanced,"n_estimators=200, max_depth=None",0.4923 ± 0.0330,—,0.771,ensemble bagging
+E04,HistGradientBoosting,StdScaler + OHE + class_weight=balanced,"max_iter=100, lr=0.1, max_depth=None",0.4861 ± 0.0508,—,1.101,ensemble boosting
+E05,SVC (RBF),StdScaler + OHE + class_weight=balanced,"C=1.0, kernel=rbf, gamma=scale",0.5240 ± 0.0509,—,0.528,berbasis kernel
+E08,SVC (Tuned),StdScaler + OHE + class_weight=balanced,"C=5.0, gamma=scale",0.5342 ± 0.0558,0.5499,0.411,model final terpilih
+E07,RandomForest (Tuned),StdScaler + OHE + class_weight=balanced,"max_depth=10, min_samples_leaf=3, n_estimators=100",0.5329 ± 0.0551,—,0.196,hasil tuning GridSearchCV
+E06,HistGradientBoosting (Tuned),StdScaler + OHE + class_weight=balanced,"learning_rate=0.03, max_iter=100, max_leaf_nodes=15, min_samples_leaf=10",0.5256 ± 0.0303,—,0.466,hasil tuning GridSearchCV
+E08,SVC (Tuned),StdScaler + OHE + class_weight=balanced,"C=5.0, gamma=scale",0.5342 ± 0.0558,0.5499,0.411,model final terpilih
+E07,RandomForest (Tuned),StdScaler + OHE + class_weight=balanced,"max_depth=10, min_samples_leaf=3, n_estimators=100",0.5329 ± 0.0551,—,0.196,hasil tuning GridSearchCV
+E06,HistGradientBoosting (Tuned),StdScaler + OHE + class_weight=balanced,"learning_rate=0.03, max_iter=100, max_leaf_nodes=15, min_samples_leaf=10",0.5256 ± 0.0303,—,0.466,hasil tuning GridSearchCV
